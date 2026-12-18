@@ -1,0 +1,16 @@
+{
+  "name": "shopping-cart-system",
+  "version": "1.0.0",
+  "description": "Projet pédagogique de refactoring et de Design Patterns en JavaScript",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo:v1": "node src/iterations/v1-procedural.js",
+    "demo:v2": "node src/iterations/v2-module.js",
+    "demo:v3": "node src/iterations/v3-clean-code.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
